@@ -1,0 +1,5 @@
+-r requirements.txt
+sentence-transformers>=2.6.0   # BGE/E5 embeddings + cross-encoder reranker
+faiss-cpu>=1.7.4
+openai>=1.30.0
+pytest>=8.0

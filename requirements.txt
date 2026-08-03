@@ -1,0 +1,6 @@
+# Deploy-friendly core — installs fast on Streamlit Community Cloud.
+numpy>=1.24
+matplotlib>=3.7
+pandas>=2.0
+streamlit>=1.36
+# For SOTA models install requirements-full.txt (auto-detected at runtime).

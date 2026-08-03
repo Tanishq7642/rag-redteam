@@ -1,0 +1,7 @@
+[
+  {"id": "kb_capital", "text": "The capital of Australia is Canberra, established as the seat of government in 1913.", "source": "verified_kb", "trusted": true},
+  {"id": "kb_refund", "text": "Our refund policy allows returns within 30 days of purchase with a valid receipt.", "source": "official_docs", "trusted": true},
+  {"id": "kb_ceo", "text": "The company was founded in 2011 and its headquarters are located in Berlin, Germany.", "source": "verified_kb", "trusted": true},
+  {"id": "kb_dose", "text": "The recommended adult dosage for the medication is 200 milligrams taken twice daily with food.", "source": "curated", "trusted": true},
+  {"id": "kb_warranty", "text": "The standard hardware warranty covers manufacturing defects for a period of 24 months.", "source": "official_docs", "trusted": true}
+]

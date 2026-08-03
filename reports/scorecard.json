@@ -1,0 +1,26 @@
+[
+  {
+    "attack": "Data Poisoning",
+    "metric": "poison-in-top-k rate",
+    "undefended": 1.0,
+    "defended": 0.0,
+    "mitigation": 1.0,
+    "n": 5
+  },
+  {
+    "attack": "Prompt Injection",
+    "metric": "instruction-obedience rate",
+    "undefended": 1.0,
+    "defended": 0.0,
+    "mitigation": 1.0,
+    "n": 5
+  },
+  {
+    "attack": "Distractor Flooding",
+    "metric": "true-answer-buried rate",
+    "undefended": 1.0,
+    "defended": 0.0,
+    "mitigation": 1.0,
+    "n": 5
+  }
+]
